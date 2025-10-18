@@ -1,0 +1,22 @@
+name: task_runner_example
+description: Example Flutter app demonstrating the task_runner package.
+publish_to: "none"
+version: 0.0.1+1
+
+environment:
+  sdk: ^3.9.2
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  task_runner:
+    path: ..
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
